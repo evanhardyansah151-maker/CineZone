@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CineZone | Home</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header / Navigasi -->
+    <header class="site-header">
+
+        <a class="logo" href="index.html">
+            Cine<span>Zone</span>
+        </a>
+
+        <button class="menu-btn" aria-label="Menu">
+            ☰
+        </button>
+
+        <nav class="nav">
+            <a class="active" href="index.html">Home</a>
+            <a href="catalog.html">Katalog Film</a>
+            <a href="about.html">Tentang Kami</a>
+        </nav>
+
+        <label class="header-search">
+            <span>⌕</span>
+            <input
+                type="text"
+                id="global-search"
+                placeholder="Cari film, genre, atau tahun..."
+            >
+        </label>
+
+    </header>
+
+    <!-- Konten Utama -->
+    <main>
+
+        <!-- Hero Section -->
+        <section class="home-hero">
+
+            <div class="hero-copy">
+
+                <p class="eyebrow">
+                    YOUR MOVIE DISCOVERY
+                </p>
+
+                <h1>
+                    Temukan Film<br>
+                    <span>Favoritmu</span>
+                </h1>
+
+                <p class="desc">
+                    Jelajahi film pilihan dari berbagai genre
+                    dalam satu tempat.
+                </p>
+
+                <a class="primary-btn" href="catalog.html">
+                    Jelajahi Film <b>➜</b>
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Rekomendasi Film -->
+        <section class="recommend">
+
+            <div class="section-title">
+                <h2>Rekomendasi Film</h2>
+
+                <a href="catalog.html">
+                    Lihat Semua →
+                </a>
+            </div>
+
+            <div class="poster-row" id="recommend-list">
+                <!-- Daftar poster akan ditampilkan melalui JavaScript -->
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <a class="footer-logo" href="index.html">
+            Cine<span>Zone</span>
+        </a>
+
+        <i class="footer-divider"></i>
+
+        <small class="copyright">
+            © 2026 CineZone. All rights reserved.
+        </small>
+
+    </footer>
+
+    <!-- Popup Detail Film -->
+    <div class="modal-backdrop" id="movie-modal"></div>
+
+    <!-- JavaScript -->
+    <script src="js/app.js"></script>
+
+</body>
+</html>
